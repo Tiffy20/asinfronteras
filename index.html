@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Amigos sin Fronteras</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Inicio" name="keywords">
+    <meta content="Conoce los mejores tours alrededor del mundo" name="description">
+
+    <!-- Favicon -->
+    <link href="favicon-32x32.png?v=2" type="image/png"  rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700;900&family=Roboto:wght@400;500;600;700&family=Raleway:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/tempusdominus-bootstrap-4/5.1.2/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/chatbot.css" rel="stylesheet">
+    <link href="css/testimonials.css?v=3" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- WhatsApp icon Start-->
+     <div id="whatsapp">
+
+     </div>
+
+    <!-- WhatsApp icon End-->
+
+    <!-- Navbar Start -->
+    <div class="container-fluid p-0 position-relative" id="inicio" style="background-image: url('images/sunset_airplane_bg.png'); background-position: center top; background-size: cover; background-repeat: no-repeat; background-color: #FAF8F2; min-height: 100vh; padding-bottom: 5rem; border-bottom: 2px solid #FAF8F2;">
+        <!-- Navbar Start -->
+        <div class="container-fluid position-fixed w-100" style="top: 25px; z-index: 1030;">
+            <div class="container">
+                <nav class="navbar navbar-expand-lg glass-nav navbar-light rounded-pill py-1 px-4 shadow-sm" style="min-height: 60px;">
+                    <!-- Mobile Logo (visible on mobile only) -->
+                    <a href="#inicio" class="navbar-brand d-lg-none" id="logo-mobile" style="margin-right: auto;">
+                    </a>
+                    
+                    <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse" style="position: relative; z-index: 1050;">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    
+                    <div class="collapse navbar-collapse justify-content-between align-items-center" id="navbarCollapse">
+                        <!-- Left Side Nav -->
+                        <div class="navbar-nav align-items-center">
+                            <div class="nav-item dropdown" id="internacionales">
+                            </div>
+                            <div id="nacionales" class="nav-item">
+                            </div>
+                            <div class="nav-item dropdown" id="mas-destinos">
+                            </div>
+                        </div>
+                        
+                        <!-- Desktop Logo (centered naturally via flexbox) -->
+                        <a href="#inicio" class="navbar-brand d-none d-lg-flex align-items-center mx-4" id="logo">
+                        </a>
+                        
+                        <!-- Right Side Nav -->
+                        <div class="navbar-nav align-items-center">
+                            <a href="#aboutus" class="nav-item nav-link">¿Quiénes Somos?</a>
+                            <a href="#contact" class="nav-item nav-link">Contacto</a>
+                            <div id="cambio" class="nav-item">
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+        <!-- Navbar End -->
+
+        <!-- Hero Content -->
+        <div class="container text-center position-relative" style="z-index: 1; padding-top: 20vh; padding-bottom: 5vh;">
+            <h1 class="font-weight-bold mb-4" style="font-family: 'Playfair Display', serif; color: #2A585E; font-size: 3rem;">Explora con Claridad y Tranquilidad</h1>
+            <h2 class="mb-5 font-weight-normal" style="max-width: 700px; margin: 0 auto; line-height: 1.6; color: #211E1C; font-size: 1.5rem;">Diseñamos experiencias de viaje inolvidables para que tú solo te preocupes por disfrutar cada instante de la aventura.</h2>
+        </div>
+
+        <!-- Carousel Start (Integrated inside Hero) -->
+        <div class="container position-relative" id="tours" style="z-index: 5; margin-top: 2rem; margin-bottom: 2rem;">
+            <div id="header-carousel" class="carousel slide carousel-fade shadow-lg" data-ride="carousel" style="border-radius: 0.5rem; overflow: hidden;">
+                <ol class="carousel-indicators" id="carousel-indicators">
+                </ol>
+                <div class="carousel-inner" id="carousel-items">
+                </div>
+            </div>
+        </div>
+        <!-- Carousel End -->
+        
+        <!-- Gradient Overlay -->
+        <div style="position: absolute; bottom: -2px; left: 0; width: 100%; height: 350px; background: -webkit-linear-gradient(top, rgba(250,248,242,0) 0%, #FAF8F2 100%); background: linear-gradient(to bottom, rgba(250,248,242,0) 0%, #FAF8F2 100%); pointer-events: none; z-index: 1;"></div>
+    </div>
+    <!-- Hero End -->
+
+    <!-- Stats Start -->
+    <div class="container-fluid px-0 py-5" style="background-color: #FAF8F2; position: relative; z-index: 2; margin-top: -2px;">
+        <!-- Stats Section in White Area -->
+        <div class="container mb-0 pt-3">
+            <div class="row justify-content-center">
+                <div class="col-md-4 col-6">
+                    <div class="text-center">
+                        <h3 class="display-4 font-weight-bold mb-0 stat-number" style="color: #F4BC33;">+100</h3>
+                        <span class="d-block text-uppercase mt-2 font-weight-medium" style="color: #4a5568; font-size: 0.9rem; letter-spacing: 1px;">Viajes diferentes</span>
+                    </div>
+                </div>
+                <div class="col-md-4 col-6" style="border-left: 2px solid #D1C5B4;">
+                    <div class="text-center">
+                        <h3 class="display-4 font-weight-bold mb-0 stat-number" style="color: #F4BC33;">+1000</h3>
+                        <span class="d-block text-uppercase mt-2 font-weight-medium" style="color: #4a5568; font-size: 0.9rem; letter-spacing: 1px;">Clientes satisfechos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Stats End -->
+
+    <!-- About Option 1 Start -->
+    <style>
+        @media (min-width: 992px) {
+            .about-text-card {
+                margin-right: -80px !important;
+                position: relative;
+                z-index: 10;
+            }
+        }
+    </style>
+    <div class="container-fluid py-6" style="background-color: #FAF8F2; margin-bottom: 60px;" id="aboutus">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Text Column -->
+                <div class="col-lg-5 col-md-12 mb-4 mb-lg-0">
+                    <div style="background-color: #ffffff; border-radius: 1.5rem; padding: 3rem 2.5rem; box-shadow: 0 15px 35px rgba(45,37,34,0.06); border: 1px solid rgba(209, 197, 180, 0.2);" class="about-text-card">
+                        <span class="d-inline-block text-primary text-uppercase pb-2 mb-3 font-weight-bold" style="border-bottom: 3px solid #F4BC33; letter-spacing: 2px; font-size: 0.9rem;">¿Quiénes Somos?</span>
+                        <h2 class="mb-4" style="font-family: 'Playfair Display', serif; font-weight: 700; font-size: 2.5rem; color: #2A585E; line-height: 1.2;">Amigos <br><span style="color: #211E1C;">sin Fronteras</span></h2>
+                        <p class="mb-0" style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.05rem; font-weight: 400; line-height: 1.8; color: #4a5568;">
+                            Amigos sin Fronteras es la agencia de viajes moderna, impulsando a una nueva generación de viajeros. Te ayudamos a construir experiencias inolvidables y a diseñar viajes que ningún algoritmo por sí solo podría igualar.
+                        </p>
+                    </div>
+                </div>
+                <!-- Image Column -->
+                <div class="col-lg-7 col-md-12">
+                    <div style="background: url('images/about_backpackers.jpg?v=1') center/cover no-repeat; height: 500px; border-radius: 1.5rem; box-shadow: 0 20px 40px rgba(0,0,0,0.1);" class="about-image-frame">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- About Option 1 End -->
+
+    <!-- Best Sellers Start -->
+    <div class="container-fluid px-0 py-5" style="background-color: #FAF8F2; position: relative; z-index: 2; margin-top: -2px;">
+        <div class="row mx-0 justify-content-center text-center">
+            <div class="col-lg-6">
+                <span class="d-inline-block text-primary text-uppercase pb-2 mb-3 font-weight-bold" style="border-bottom: 3px solid #F4BC33; letter-spacing: 2px; font-size: 0.9rem;">Más vendidos</span>
+                <h2 style="font-family: 'Playfair Display', serif; font-weight: 600;">Descubre los viajes más vendidos</h2>
+            </div>
+        </div>
+        <div class="owl-carousel best-carousel" id="best-sellers">
+        </div>
+    </div>
+    <!-- Best Sellers End -->
+
+    <!-- Magazine Start -->
+    <div class="container-fluid py-6" id="magazine-section" style="position: relative; overflow: hidden; padding-top: 8rem !important;">
+        <div id="magazine-bg-image"></div>
+        <div class="container py-5" style="position: relative; z-index: 2;">
+            <div class="row" id="magazine">
+            </div>
+        </div>
+    </div>
+    <!-- Magazine End -->
+
+    <!-- Recents Start -->
+    <div class="container-fluid px-0 py-5 my-5" style="background: radial-gradient(ellipse at center, #F0E6D0 0%, rgba(250, 248, 242, 0) 70%);">
+        <div class="row mx-0 justify-content-center text-center">
+            <div class="col-lg-6">
+                <span class="d-inline-block text-primary text-uppercase pb-2 mb-3 font-weight-bold" style="border-bottom: 3px solid #F4BC33; letter-spacing: 2px; font-size: 0.9rem;">Novedades</span>
+                <h2 style="font-family: 'Playfair Display', serif; font-weight: 600;">Descubre los viajes más recientes</h2>
+            </div>
+        </div>
+        <div class="owl-carousel recents-carousel" id="recents">
+         
+        </div>
+        
+    </div>
+    <!-- Recents End -->
+
+
+    <!-- Testimonials Start -->
+    <div class="container-fluid testimonials-section" id="testimonios">
+        <div class="container">
+            <div class="row justify-content-center text-center testimonials-header">
+                <div class="col-lg-6">
+                    <span class="testimonials-subtitle">Testimoniales</span>
+                    <h2 class="testimonials-title">Lo que dicen nuestros viajeros</h2>
+                    <p class="testimonials-desc">Historias reales de personas reales que han cumplido sus sueños recorriendo el mundo con nosotros.</p>
+                </div>
+            </div>
+            
+            <div class="testimonials-masonry d-none d-lg-block">
+                <!-- Testimonial 1 (Athens) -->
+                <div class="testimonial-card">
+                    <div class="testimonial-image-container">
+                        <img class="testimonial-image" src="images/testimonials/testimonial1.jpg" alt="Mariela Mendoza en Atenas">
+                        <span class="testimonial-destination-badge">Partenón</span>
+                    </div>
+                    <div class="testimonial-content">
+                        <p class="testimonial-quote">Soy viajera frecuente y en Amigos sin Fronteras he encontrado un excelente servicio y, sobre todo, la certeza de sentirme confiada y segura con ellos.</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">MM</div>
+                            <div class="testimonial-author-info">
+                                <span class="testimonial-author-name">Mariela Mendoza</span>
+                                <span class="testimonial-author-title">Atenas, Grecia • Viajero verificado</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 (Stonehenge) -->
+                <div class="testimonial-card">
+                    <div class="testimonial-image-container">
+                        <img class="testimonial-image" src="images/testimonials/memo_galvan.jpg" alt="Memo Galván en Stonehenge">
+                        <span class="testimonial-destination-badge">Stonehenge</span>
+                    </div>
+                    <div class="testimonial-content">
+                        <p class="testimonial-quote">Hola, he viajado varias veces con Amigos sin Fronteras. Es una agencia responsable y te sabe guiar en tus dudas desde el primer contacto. He disfrutado cada viaje que he hecho y los recomiendo al 1000%.</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">MG</div>
+                            <div class="testimonial-author-info">
+                                <span class="testimonial-author-name">Memo Galván</span>
+                                <span class="testimonial-author-title">Stonehenge, Reino Unido • Viajero frecuente</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 (Berlin) -->
+                <div class="testimonial-card">
+                    <div class="testimonial-image-container">
+                        <img class="testimonial-image" src="images/testimonials/elvia_r.jpg" alt="Elvia R. en Catedral de Berlín">
+                        <span class="testimonial-destination-badge">Catedral de Berlín</span>
+                    </div>
+                    <div class="testimonial-content">
+                        <p class="testimonial-quote">¡Mis viajes con Amigos sin Fronteras han sido varios, siempre bien cuidadas y guiadas! Uno de los lugares que quedan en mi memoria de manera muy especial es ¡Berlín! ❤️</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">ER</div>
+                            <div class="testimonial-author-info">
+                                <span class="testimonial-author-name">Elvia R.</span>
+                                <span class="testimonial-author-title">Berlín, Alemania • Viajero verificado</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 4 (Egypt - Sphinx) -->
+                <div class="testimonial-card">
+                    <div class="testimonial-image-container">
+                        <img class="testimonial-image" src="images/testimonials/mayela_ramirez.jpg" alt="Mayela Ramírez en Egipto">
+                        <span class="testimonial-destination-badge">La Esfinge</span>
+                    </div>
+                    <div class="testimonial-content">
+                        <p class="testimonial-quote">Hola, soy Mayela Ramírez. Amigos sin Fronteras es una agencia responsable en toda la extensión de la palabra. Ellos han cumplido mis sueños; gracias a ellos conocí muchos lugares hermosos en Europa, incluyendo Tierra Santa, y siempre se preocupan por sus viajeros.</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">MR</div>
+                            <div class="testimonial-author-info">
+                                <span class="testimonial-author-name">Mayela Ramírez</span>
+                                <span class="testimonial-author-title">Giza, Egipto • Viajero verificado</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 5 (Egypt - Camel) -->
+                <div class="testimonial-card">
+                    <div class="testimonial-image-container">
+                        <img class="testimonial-image" src="images/testimonials/testimonial5.jpg" alt="Maggie Hdz en Pirámides de Giza">
+                        <span class="testimonial-destination-badge">Las Pirámides</span>
+                    </div>
+                    <div class="testimonial-content">
+                        <p class="testimonial-quote">Quiero recomendar a la agencia de viajes Amigos sin Fronteras. Llevo 3 años viajando con ellos y lo seguiré haciendo, si Dios me lo permite, porque es una agencia muy responsable y segura. El sueño de muchos de nosotros es conocer el mundo lo más que podamos, y creo que lo estoy logrando con ellos. ¡Antes acumulaba cosas y ahora acumulo viajes! 🌎🛫 Ahora sé que con ellos mis ahorros están seguros y no tendré que preocuparme por alguna estafa; ¡cada peso gastado es con la seguridad de que tendré hermosas anécdotas que contarle a mis nietos! 🫠🫶✨️💯</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">MH</div>
+                            <div class="testimonial-author-info">
+                                <span class="testimonial-author-name">Maggie Hdz</span>
+                                <span class="testimonial-author-title">Giza, Egipto • Viajando desde hace 3 años</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Call to Action (CTA) Card to balance layout -->
+                <div class="testimonial-card card-teal text-center" style="padding: 3.5rem 2rem;">
+                    <div class="d-flex flex-column align-items-center">
+                        <i class="fas fa-compass mb-4" style="font-size: 3rem; color: #F4BC33;"></i>
+                        <h3 style="font-family: 'Playfair Display', serif; font-weight: 700; color: #ffffff; margin-bottom: 15px; font-size: 1.6rem; line-height: 1.3;">¿Listo para acumular viajes, no cosas?</h3>
+                        <p style="font-family: 'Plus Jakarta Sans', sans-serif; color: #ffffff !important; font-size: 0.95rem; margin-bottom: 25px; line-height: 1.5;">Diseñemos juntos tu próxima gran aventura con la seguridad y confianza que mereces.</p>
+                        <a href="#contact" class="btn btn-light rounded-pill py-3 px-5 font-weight-bold" style="color: var(--primary, #2A585E); border: none; font-size: 0.9rem; letter-spacing: 1px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: transform 0.3s ease;">PLANEAR MI VIAJE</a>
+                    </div>
+                </div>
+
+                <!-- Testimonial 6 (Pao M) -->
+                <div class="testimonial-card">
+                    <div class="testimonial-image-container">
+                        <img class="testimonial-image" src="images/testimonials/pao_m.jpg" alt="Pao M. en París">
+                        <span class="testimonial-destination-badge">Torre Eiffel</span>
+                    </div>
+                    <div class="testimonial-content">
+                        <p class="testimonial-quote">Es una agencia completa en todos los sentidos. La atención es buena, los hoteles limpios, bonitos y con desayunos ricos. Conoces muchísimo cada día, y los guías son divertidos y amables. El mejor viaje de mi vida lo viví con ellos. 🫰🏻</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">PM</div>
+                            <div class="testimonial-author-info">
+                                <span class="testimonial-author-name">Pao M.</span>
+                                <span class="testimonial-author-title">París, Francia • Viajero verificado</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 7 (Cali R) -->
+                <div class="testimonial-card">
+                    <div class="testimonial-image-container">
+                        <img class="testimonial-image" src="images/testimonials/cali_r.jpg" alt="Cali R. en la Gran Muralla">
+                        <span class="testimonial-destination-badge">Gran Muralla</span>
+                    </div>
+                    <div class="testimonial-content">
+                        <p class="testimonial-quote">Viajar con Amigos Sin Fronteras ha sido una de las mejores decisiones que he tomado. Cada viaje me emociona porque siempre sé que viviré una nueva aventura llena de momentos increíbles e inolvidables. Gracias a esta agencia he conocido personas maravillosas que con el tiempo se han convertido en grandes amigos. Cada experiencia ha sido única, llena de diversión, buena organización y recuerdos que atesoraré para siempre. Sin duda, seguiré viajando con ellos y creando nuevas historias. ¡Los recomiendo ampliamente a cualquiera que quiera conocer lugares increíbles y compartir el camino con personas extraordinarias! ✈️❤️</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">CR</div>
+                            <div class="testimonial-author-info">
+                                <span class="testimonial-author-name">Cali R.</span>
+                                <span class="testimonial-author-title">China • Viajero verificado</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+                        <!-- Carrusel para Móviles y Tablets -->
+            <!-- Contenedor responsivo para móviles -->
+            <div class="d-block d-lg-none">
+                <div class="owl-carousel testimonials-carousel">
+                <!-- Testimonial 1 (Athens) -->
+                <div class="testimonial-card">
+                    <div class="testimonial-image-container">
+                        <img class="testimonial-image" src="images/testimonials/testimonial1.jpg" alt="Mariela Mendoza en Atenas">
+                        <span class="testimonial-destination-badge">Partenón</span>
+                    </div>
+                    <div class="testimonial-content">
+                        <p class="testimonial-quote">Soy viajera frecuente y en Amigos sin Fronteras he encontrado un excelente servicio y, sobre todo, la certeza de sentirme confiada y segura con ellos.</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">MM</div>
+                            <div class="testimonial-author-info">
+                                <span class="testimonial-author-name">Mariela Mendoza</span>
+                                <span class="testimonial-author-title">Atenas, Grecia • Viajero verificado</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 (Stonehenge) -->
+                <div class="testimonial-card">
+                    <div class="testimonial-image-container">
+                        <img class="testimonial-image" src="images/testimonials/memo_galvan.jpg" alt="Memo Galván en Stonehenge">
+                        <span class="testimonial-destination-badge">Stonehenge</span>
+                    </div>
+                    <div class="testimonial-content">
+                        <p class="testimonial-quote">Hola, he viajado varias veces con Amigos sin Fronteras. Es una agencia responsable y te sabe guiar en tus dudas desde el primer contacto. He disfrutado cada viaje que he hecho y los recomiendo al 1000%.</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">MG</div>
+                            <div class="testimonial-author-info">
+                                <span class="testimonial-author-name">Memo Galván</span>
+                                <span class="testimonial-author-title">Stonehenge, Reino Unido • Viajero frecuente</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 (Berlin) -->
+                <div class="testimonial-card">
+                    <div class="testimonial-image-container">
+                        <img class="testimonial-image" src="images/testimonials/elvia_r.jpg" alt="Elvia R. en Catedral de Berlín">
+                        <span class="testimonial-destination-badge">Catedral de Berlín</span>
+                    </div>
+                    <div class="testimonial-content">
+                        <p class="testimonial-quote">¡Mis viajes con Amigos sin Fronteras han sido varios, siempre bien cuidadas y guiadas! Uno de los lugares que quedan en mi memoria de manera muy especial es ¡Berlín! ❤️</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">ER</div>
+                            <div class="testimonial-author-info">
+                                <span class="testimonial-author-name">Elvia R.</span>
+                                <span class="testimonial-author-title">Berlín, Alemania • Viajero verificado</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 4 (Egypt - Sphinx) -->
+                <div class="testimonial-card">
+                    <div class="testimonial-image-container">
+                        <img class="testimonial-image" src="images/testimonials/mayela_ramirez.jpg" alt="Mayela Ramírez en Egipto">
+                        <span class="testimonial-destination-badge">La Esfinge</span>
+                    </div>
+                    <div class="testimonial-content">
+                        <p class="testimonial-quote">Hola, soy Mayela Ramírez. Amigos sin Fronteras es una agencia responsable en toda la extensión de la palabra. Ellos han cumplido mis sueños; gracias a ellos conocí muchos lugares hermosos en Europa, incluyendo Tierra Santa, y siempre se preocupan por sus viajeros.</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">MR</div>
+                            <div class="testimonial-author-info">
+                                <span class="testimonial-author-name">Mayela Ramírez</span>
+                                <span class="testimonial-author-title">Giza, Egipto • Viajero verificado</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 5 (Egypt - Camel) -->
+                <div class="testimonial-card">
+                    <div class="testimonial-image-container">
+                        <img class="testimonial-image" src="images/testimonials/testimonial5.jpg" alt="Maggie Hdz en Pirámides de Giza">
+                        <span class="testimonial-destination-badge">Las Pirámides</span>
+                    </div>
+                    <div class="testimonial-content">
+                        <p class="testimonial-quote">Quiero recomendar a la agencia de viajes Amigos sin Fronteras. Llevo 3 años viajando con ellos y lo seguiré haciendo, si Dios me lo permite, porque es una agencia muy responsable y segura. El sueño de muchos de nosotros es conocer el mundo lo más que podamos, y creo que lo estoy logrando con ellos. ¡Antes acumulaba cosas y ahora acumulo viajes! 🌎🛫 Ahora sé que con ellos mis ahorros están seguros y no tendré que preocuparme por alguna estafa; ¡cada peso gastado es con la seguridad de que tendré hermosas anécdotas que contarle a mis nietos! 🫠🫶✨️💯</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">MH</div>
+                            <div class="testimonial-author-info">
+                                <span class="testimonial-author-name">Maggie Hdz</span>
+                                <span class="testimonial-author-title">Giza, Egipto • Viajando desde hace 3 años</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 6 (Pao M) -->
+                <div class="testimonial-card">
+                    <div class="testimonial-image-container">
+                        <img class="testimonial-image" src="images/testimonials/pao_m.jpg" alt="Pao M. en París">
+                        <span class="testimonial-destination-badge">Torre Eiffel</span>
+                    </div>
+                    <div class="testimonial-content">
+                        <p class="testimonial-quote">Es una agencia completa en todos los sentidos. La atención es buena, los hoteles limpios, bonitos y con desayunos ricos. Conoces muchísimo cada día, y los guías son divertidos y amables. El mejor viaje de mi vida lo viví con ellos. 🫰🏻</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">PM</div>
+                            <div class="testimonial-author-info">
+                                <span class="testimonial-author-name">Pao M.</span>
+                                <span class="testimonial-author-title">París, Francia • Viajero verificado</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 7 (Cali R) -->
+                <div class="testimonial-card">
+                    <div class="testimonial-image-container">
+                        <img class="testimonial-image" src="images/testimonials/cali_r.jpg" alt="Cali R. en la Gran Muralla">
+                        <span class="testimonial-destination-badge">Gran Muralla</span>
+                    </div>
+                    <div class="testimonial-content">
+                        <p class="testimonial-quote">Viajar con Amigos Sin Fronteras ha sido una de las mejores decisiones que he tomado. Cada viaje me emociona porque siempre sé que viviré una nueva aventura llena de momentos increíbles e inolvidables. Gracias a esta agencia he conocido personas maravillosas que con el tiempo se han convertido en grandes amigos. Cada experiencia ha sido única, llena de diversión, buena organización y recuerdos que atesoraré para siempre. Sin duda, seguiré viajando con ellos y creando nuevas historias. ¡Los recomiendo ampliamente a cualquiera que quiera conocer lugares increíbles y compartir el camino con personas extraordinarias! ✈️❤️</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">CR</div>
+                            <div class="testimonial-author-info">
+                                <span class="testimonial-author-name">Cali R.</span>
+                                <span class="testimonial-author-title">China • Viajero verificado</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Call to Action (CTA) Card -->
+                <div class="testimonial-card card-teal text-center d-flex flex-column justify-content-center align-items-center" style="padding: 3.5rem 2rem; min-height: 100%;">
+                    <div class="d-flex flex-column align-items-center">
+                        <i class="fas fa-compass mb-4" style="font-size: 3rem; color: #F4BC33;"></i>
+                        <h3 style="font-family: 'Playfair Display', serif; font-weight: 700; color: #ffffff; margin-bottom: 15px; font-size: 1.6rem; line-height: 1.3;">¿Listo para acumular viajes, no cosas?</h3>
+                        <p style="font-family: 'Plus Jakarta Sans', sans-serif; color: #ffffff !important; font-size: 0.95rem; margin-bottom: 25px; line-height: 1.5;">Diseñemos juntos tu próxima gran aventura con la seguridad y confianza que mereces.</p>
+                        <a href="#contact" class="btn btn-light rounded-pill py-3 px-5 font-weight-bold" style="color: var(--primary, #2A585E); border: none; font-size: 0.9rem; letter-spacing: 1px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: transform 0.3s ease;">PLANEAR MI VIAJE</a>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+    </div>
+    <!-- Testimonials End -->
+
+    
+
+    <!-- Slogan Start -->
+    <style>
+        .slogan-parallax {
+            background: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)), url('images/slogan_bg.jpg?v=1') center/cover no-repeat fixed;
+            min-height: 380px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+        }
+        .slogan-text {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            color: #FFFFFF;
+            font-size: 3.5rem;
+            letter-spacing: 2px;
+            font-style: italic;
+            text-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+            margin: 0;
+        }
+        @media (max-width: 768px) {
+            .slogan-text {
+                font-size: 2.2rem;
+            }
+            .slogan-parallax {
+                min-height: 250px;
+                background-attachment: scroll !important; /* Prevents visual glitches on mobile devices */
+            }
+        }
+    </style>
+    <div class="container-fluid slogan-parallax">
+        <div class="container">
+            <h2 class="slogan-text">Más amigos menos fronteras</h2>
+        </div>
+    </div>
+    <!-- Slogan End -->
+
+    <!-- Footer Start -->
+    <div class="footer container-fluid position-relative bg-dark" style="margin-top: 0; padding-top: 100px; padding-bottom: 80px;" id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 pr-lg-5 mb-5 mb-lg-0 text-white-50" id="footer" style="font-weight: 300;">
+
+                </div>
+                <div class="col-lg-6 pl-lg-5">
+                        <h2 class="text-white text-center mb-5" style="font-family: 'Playfair Display', serif; font-weight: 600; letter-spacing: 2px;">Contáctanos</h2>
+                        <form id="contact-form">
+                            <div class="form-row">
+                                <div class="col-sm-6">
+                                    <div class="form-group mb-4">
+                                        <input type="text" class="form-control text-white premium-input" placeholder="Nombre" required="required" id="nombre"/>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <div class="form-group mb-4">
+                                        <input type="email" class="form-control text-white premium-input" placeholder="Correo" required="required" id="correo"/>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="col-sm-6">
+                                    <div class="form-group mb-4">
+                                        <input type="number" class="form-control text-white premium-input" placeholder="WhatsApp" required="required" id="tel"/>
+                                    </div>
+                                </div>
+                                <div class="col-sm-6">
+                                    <div class="form-group mb-4">
+                                        <input type="text" class="form-control text-white premium-input" placeholder="Asunto" required="required" id="asunto"/>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="col-sm-12">
+                                    <div class="form-group mb-5">
+                                        <input type="text" class="form-control text-white premium-input" placeholder="Mensaje" required="required" id="mensaje"/>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="col-sm-12">
+                                    <button onclick="sendEmail()" class="btn btn-block footer-send-btn" type="button" id="enviar">ENVIAR MENSAJE</button>
+                                </div>
+                            </div>
+                        </form>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid bg-dark text-light border-top py-4" style="border-color: rgba(256, 256, 256, .15) !important;">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center text-md-center mb-3 mb-md-0">
+                    <p class="m-0 text-center w-100" style="color: rgba(255, 255, 255, 0.85) !important; font-size: 0.9rem; text-align: center !important;">Desarrollado por <a href="https://nefertaritravel.com.mx" target="_blank" style="color: #F4BC33 !important; font-weight: 600; text-decoration: none;">Nefertari Travel</a>. &copy; Todos los derechos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <!--<a href="#" class="btn btn-lg btn-primary back-to-top"><i class="fa fa-angle-double-up"></i></a>-->
+
+
+    <!-- JavaScript Libraries -->
+    <script src="js/conf.js"></script>
+
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-easing/1.4.1/jquery.easing.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Counter-Up/1.0.0/jquery.counterup.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.29.1/moment.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment-timezone/0.5.33/moment-timezone-with-data.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/tempusdominus-bootstrap-4/5.1.2/js/tempusdominus-bootstrap-4.min.js"></script>
+
+
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+    <script src="js/home.js"></script>
+    <script src="js/estructura.js"></script>
+
+    <!-- Chatbot Start -->
+    <!-- Botón flotante -->
+    <button id="chatbot-toggle" class="chatbot-toggle">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 18.061 5.97 5.97 0 016 16c0-.528-.069-1.04-.2-1.528C4.544 13.09 4 11.106 4 9c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z" />
+        </svg>
+    </button>
+
+    <!-- Ventana del Chat -->
+    <div id="chatbot-window" class="chatbot-window hidden">
+        <div class="chatbot-header">
+            <h4>Amigos IA</h4>
+            <div class="chatbot-social-links">
+                <a href="#" id="chatbot-fb-link" target="_blank" title="Facebook" style="display:none;"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" id="chatbot-ig-link" target="_blank" title="Instagram" style="display:none;"><i class="fab fa-instagram"></i></a>
+                <a href="#" id="chatbot-wa-link" target="_blank" title="WhatsApp" style="display:none;"><i class="fab fa-whatsapp"></i></a>
+                <button id="chatbot-close">&times;</button>
+            </div>
+        </div>
+        <!-- Hours Banner -->
+        <div style="background-color: #FAF8F2; color: #2A585E; padding: 8px 15px; font-size: 11px; text-align: center; border-bottom: 1px solid rgba(42, 88, 94, 0.1); font-weight: 500; font-family: 'Roboto', sans-serif; display: flex; align-items: center; justify-content: center; gap: 6px;">
+            <i class="far fa-clock"></i>
+            <span>Horario: Lunes a Sábado de 9:00 am a 7:00 pm (Hora de la CDMX)</span>
+        </div>
+        <div id="chatbot-messages" class="chatbot-messages">
+            <div class="message bot-message">¡Hola! Soy Sofía, tu asistente virtual de viajes de Amigos Sin Fronteras. Para brindarte una atención personalizada, cuéntame: ¿Cuál es tu nombre? ✈️🌎</div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbot-input-field" placeholder="Escribe un mensaje...">
+            <button id="chatbot-send">Enviar</button>
+        </div>
+    </div>
+    <!-- Chatbot End -->
+
+    <!-- Testimonial Modal -->
+    <div id="testimonial-modal" class="premium-modal">
+        <div class="premium-modal-content">
+            <span class="close-modal" style="position: absolute; right: 20px; top: 15px; color: #718096; font-size: 28px; font-weight: bold; cursor: pointer; transition: color 0.2s; z-index: 100;">&times;</span>
+            <p id="modal-quote" style="font-family: 'Playfair Display', serif; font-size: 1.25rem; line-height: 1.6; color: #211E1C; margin-top: 1.5rem; margin-bottom: 1.5rem; text-align: justify;"></p>
+            <div id="modal-author" style="display: flex; align-items: center; border-top: 1px solid rgba(0,0,0,0.05); padding-top: 1.5rem; margin-bottom: 1rem;">
+                <!-- Author details will be injected here -->
+            </div>
+            <button class="btn btn-primary btn-block close-modal-btn mt-3" style="border-radius: 30px; font-weight: 600; background-color: #2A585E; border-color: #2A585E;">Cerrar</button>
+        </div>
+    </div>
+
+    
+
+    <script src="js/chatbot.js"></script>
+</body>
+
+</html>
